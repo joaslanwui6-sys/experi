@@ -1,0 +1,95 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>experience</title>
+    <style> *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: red;
+    flex-direction: column;
+    display:flex;
+    align-items: center;
+    justify-content: center; 
+    height:100vh;
+}
+.justify-content button{
+    padding: 10px;
+    margin-left: 50px;
+    margin-top: 40px;
+    width: 55vh;
+    font-size: 34px;
+    border-radius: 45px;
+    background-color: blueviolet;
+    transition: 0.7s ease;color: black;
+    cursor: pointer;
+
+}
+
+.justify-content{
+    padding: 30px;
+    background-color: orange;
+
+    margin: 15px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 35px;
+    box-shadow:0 30px 20px red;
+    border-radius: 24px;
+}
+.justify-content input{
+            padding: 10px;
+            background-color: red;
+            width: 50vh;
+            border-radius: 40px;
+            box-shadow: 0 30px 20px rgb(51, 87, 153);
+            margin-bottom:30px;
+            text-decoration: none;
+            transition: 0.5s ease;
+            color: rgb(0, 0, 0);
+            font-size:45 ;
+            font-weight: bold;
+            flex-direction: column;
+            margin-left: 50px;
+}
+.justify-content ::placeholder{
+    margin-bottom: 65px;
+    margin-top: 45px;
+    transition: 0.5s ease ;
+    font-weight: bold;
+    color: blue;
+}
+.justify-content p{
+ font-size: 30px;
+ font-weight: bold;
+ transition: 5s ease;
+ color: rgb(43, 92, 226);
+ text-shadow: 0 20px 20px 20px rgb(146, 130, 238);
+ text-align: center;
+ margin-bottom: 30px;
+ cursor: pointer;    
+}
+.justify-content button:hover{
+    background-color:red;
+}
+</style>
+</head>
+<div class="justify-content"><h2>Bienvenue</h2>
+    <p>quelle est votre nom</p>
+    <input type="text" placeholder="NAME" required >
+    <br>
+    <input type="email" placeholder="email" required>
+    <br>
+    <label input="checkbox">remeber</label>
+    <a href="#" class="lien bleu">mot de passe oublie</a>
+    <p> pas de conpte<a href="#" class="lien bleu"> s'inscrire</a></p>
+    <button onclick="verifiernom()">valider </button>
+      
+</div>
+
+</html> 
